@@ -1,5 +1,7 @@
 # 🎉 Welcome to the projects wiki!
 
+This repository is for generating project ideas and submitting project proposals for the CodersHQ community.
+
 In this tab you will find most of the resources, tutorials, tips and tricks on how to leverage this repo.
 
 ## Important Sections
